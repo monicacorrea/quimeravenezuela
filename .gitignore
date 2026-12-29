@@ -28,3 +28,10 @@ tweets.csv
 
 # Testing
 .pytest_cache/
+
+# Private research exports and notebooks
+*.ipynb
+*.csv
+*.xlsx
+*.sqlite*
+*.db

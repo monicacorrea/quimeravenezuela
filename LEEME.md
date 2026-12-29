@@ -4,7 +4,7 @@ Empecé a investigar en Twitter los relatos de lo que sueñan los venezolanos so
 
 Tecnologías
 Lenguaje: Python
-Librerías: Tweepy, CSV.
+Recopilación con SocialData y Requests. Consulta el [README](README.md) para ver el flujo actual y las instrucciones de uso.
 
 Sueños publicados en: https://twitter.com/QuimeraVzla
 
